@@ -4,5 +4,6 @@
   "interfaceFontFamily": "Chalkboard SE",
   "textFontFamily": "Chalkboard SE",
   "baseFontSize": 21,
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "showRibbon": true
 }
