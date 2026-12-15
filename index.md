@@ -3,7 +3,8 @@
 - #LF02
 - #LF06 
 - #LF07 
-	- [[Grundlagen-Home]]
+	- [[01. Grundlagen-Home]]
+	- #LF07-Projekt 
 - #LF08
 	- [[Grundlagen]]
 - #LF09

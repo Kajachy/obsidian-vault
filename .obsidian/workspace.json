@@ -11,40 +11,14 @@
             "id": "33703b21413ab645",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "docs/LF07/Tabellen-Schema-esp-chat.png"
-              },
-              "icon": "lucide-image",
-              "title": "Tabellen-Schema-esp-chat"
-            }
-          },
-          {
-            "id": "44de7187c88aec9f",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "LF07/Projekt/01. Projektgrundlage.md",
+                "file": "index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01. Projektgrundlage"
-            }
-          },
-          {
-            "id": "bf4371bf9a5610c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "LF07/Projekt/04. Webserver.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "04. Webserver"
+              "title": "index"
             }
           }
         ]
@@ -239,22 +213,28 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6d5a9e648d3cc00e",
+  "active": "33703b21413ab645",
   "lastOpenFiles": [
+    "LF07/Projekt/04. Webserver.md",
+    "LF07/Projekt/01. Projektgrundlage.md",
+    "LF07/Grundlagen/01. Grundlagen-Home.md",
+    "index.md",
+    "LF07/Grundlagen/06. QoS - Quality of Service.md",
+    "LF07/Grundlagen/05. MQTT.md",
+    "LF07/Grundlagen/04. CPS & IoT.md",
+    "LF07/Grundlagen/03. Fall 2.md",
+    "LF07/Grundlagen/02. Fall 1.md",
+    "LF07/Grundlagen",
+    "docs/LF07/Tabellen-Schema-esp-chat.png",
     "LF07/Projekt/05. Weboberfläche.md",
     "LF07/Projekt/06. Wemos.md",
-    "LF07/Projekt/04. Webserver.md",
     "LF07/Projekt/08. Probleme & Lösungen.md",
     "LF07/Projekt/07. Testfälle.md",
     "LF07/Projekt/03. Datenbank.md",
     "LF07/Projekt/02. Wochenplanung.md",
-    "LF07/Projekt/01. Projektgrundlage.md",
-    "docs/LF07/Tabellen-Schema-esp-chat.png",
-    "LF07/CPS & IoT.md",
     "LF07/Projekt",
     "docs/Englisch/IT Milestones p 29 - Making and receiving phone calls.jpg",
     "Englisch/Telephone calls.md",
-    "index.md",
     "docs/Englisch/IT Milestones p 30 - Intercultural box; telephone call.jpg",
     "LF06/Skript.md",
     "LF06/Kundengespräch.md",
@@ -267,11 +247,6 @@
     "LF09/7. Inter-VLAN-Routing.md",
     "LF09/5. VLAN-Konzept.md",
     "LF09/4. Addresskonzept.md",
-    "LF09/3. Verkabelung.md",
-    "LF09/1. Einleitung & Aufgabe.md",
-    "LF09/11. Fazit.md",
-    "LF09/10. Absicherung & Sicherheit.md",
-    "LF09/8. ACLs & Testprotokoll.md",
     "docs/LF09/TW1-Lernsituation.pdf",
     "docs/LF09/packetTracer.pkt",
     "docs/LF09/topologie.png",
@@ -282,7 +257,6 @@
     "package-lock.json",
     "LF09",
     "docs/LF07/Anwendungsfaelle_Mikrocontroller.pdf",
-    "docs/LF08/Aufgabenpaket_4_SQL.pdf",
     "docs/LF08/EER-Diagramm.png",
     "docs/LF08/EER-Diagramm.png",
     "Excalidraw/Ergebnisse/ER-Diagramm.png",
