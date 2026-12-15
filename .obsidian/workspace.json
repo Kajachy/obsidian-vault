@@ -4,39 +4,47 @@
     "type": "split",
     "children": [
       {
-        "id": "efdca2832b817fcc",
+        "id": "be07f920a34b050a",
         "type": "tabs",
         "children": [
           {
-            "id": "ea4b70834c6f01b5",
+            "id": "33703b21413ab645",
             "type": "leaf",
             "state": {
               "type": "image",
               "state": {
-                "file": "docs/Englisch/IT Milestones p 29 - Making and receiving phone calls.jpg"
+                "file": "docs/LF07/Tabellen-Schema-esp-chat.png"
               },
               "icon": "lucide-image",
-              "title": "IT Milestones p 29 - Making and receiving phone calls"
+              "title": "Tabellen-Schema-esp-chat"
             }
-          }
-        ]
-      },
-      {
-        "id": "dd2467f830b63193",
-        "type": "tabs",
-        "children": [
+          },
           {
-            "id": "e7e2bfd6829423f9",
+            "id": "44de7187c88aec9f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Englisch/Telephone calls.md",
+                "file": "LF07/Projekt/01. Projektgrundlage.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Telephone calls"
+              "title": "01. Projektgrundlage"
+            }
+          },
+          {
+            "id": "bf4371bf9a5610c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LF07/Projekt/04. Webserver.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "04. Webserver"
             }
           }
         ]
@@ -73,7 +81,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ToDo",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -101,8 +109,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b5d86eeb52fa3083",
@@ -232,8 +239,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7e2bfd6829423f9",
+  "active": "6d5a9e648d3cc00e",
   "lastOpenFiles": [
+    "LF07/Projekt/05. Weboberfläche.md",
+    "LF07/Projekt/06. Wemos.md",
+    "LF07/Projekt/04. Webserver.md",
+    "LF07/Projekt/08. Probleme & Lösungen.md",
+    "LF07/Projekt/07. Testfälle.md",
+    "LF07/Projekt/03. Datenbank.md",
+    "LF07/Projekt/02. Wochenplanung.md",
+    "LF07/Projekt/01. Projektgrundlage.md",
+    "docs/LF07/Tabellen-Schema-esp-chat.png",
+    "LF07/CPS & IoT.md",
+    "LF07/Projekt",
     "docs/Englisch/IT Milestones p 29 - Making and receiving phone calls.jpg",
     "Englisch/Telephone calls.md",
     "index.md",
@@ -255,30 +273,20 @@
     "LF09/10. Absicherung & Sicherheit.md",
     "LF09/8. ACLs & Testprotokoll.md",
     "docs/LF09/TW1-Lernsituation.pdf",
-    "LF08/Grundlagen.md",
-    "LF08/DBMS.md",
-    "LF08/Benutzer & Berechtigungen.md",
     "docs/LF09/packetTracer.pkt",
     "docs/LF09/topologie.png",
-    "LF09/Switching (Netzwerk-Dokumentation).md",
-    "LF09/Switching (Packet Tracer).md",
     "docs/LF09/ACL-Table.png",
     "docs/LF09",
-    "PoWi/Nichtigkeit und Anfechtbarkeit.md",
-    "Switching.md",
-    "LF08/Modellierung.md",
     "docs/LF07/MQTT_Klimabox.png",
     "docs/PoWi/Nichtige-anfechtbare-RG_AB.pdf",
     "package-lock.json",
     "LF09",
     "docs/LF07/Anwendungsfaelle_Mikrocontroller.pdf",
     "docs/LF08/Aufgabenpaket_4_SQL.pdf",
-    "docs/LF08/Aufgabenpaket_2_Modellierung.pdf",
     "docs/LF08/EER-Diagramm.png",
     "docs/LF08/EER-Diagramm.png",
     "Excalidraw/Ergebnisse/ER-Diagramm.png",
     "Excalidraw/Ergebnisse/ER-Diagramm.png",
-    "docs/LF07/CPS_Beispiel.png",
     "Unbenannt.canvas"
   ]
 }
