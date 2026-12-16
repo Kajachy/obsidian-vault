@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "LF07/Projekt/01. Projektgrundlage.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "01. Projektgrundlage"
             }
           }
         ]
@@ -215,23 +215,24 @@
   },
   "active": "33703b21413ab645",
   "lastOpenFiles": [
+    "LF07/Projekt/03. Datenbank.md",
+    "docs/LF07/Tabellen-Schema-esp-chat-karten.png",
+    "docs/LF07/Tabellen-Schema-esp-chat-nachrichten.png",
     "LF07/Projekt/04. Webserver.md",
+    "LF07/Projekt/06. Wemos.md",
+    "LF07/Projekt/07. Testfälle.md",
+    "LF07/Projekt/02. Wochenplanung.md",
     "LF07/Projekt/01. Projektgrundlage.md",
-    "LF07/Grundlagen/01. Grundlagen-Home.md",
     "index.md",
+    "LF07/Grundlagen/01. Grundlagen-Home.md",
     "LF07/Grundlagen/06. QoS - Quality of Service.md",
     "LF07/Grundlagen/05. MQTT.md",
     "LF07/Grundlagen/04. CPS & IoT.md",
     "LF07/Grundlagen/03. Fall 2.md",
     "LF07/Grundlagen/02. Fall 1.md",
     "LF07/Grundlagen",
-    "docs/LF07/Tabellen-Schema-esp-chat.png",
     "LF07/Projekt/05. Weboberfläche.md",
-    "LF07/Projekt/06. Wemos.md",
     "LF07/Projekt/08. Probleme & Lösungen.md",
-    "LF07/Projekt/07. Testfälle.md",
-    "LF07/Projekt/03. Datenbank.md",
-    "LF07/Projekt/02. Wochenplanung.md",
     "LF07/Projekt",
     "docs/Englisch/IT Milestones p 29 - Making and receiving phone calls.jpg",
     "Englisch/Telephone calls.md",
@@ -246,7 +247,6 @@
     "LF09/2. Planung.md",
     "LF09/7. Inter-VLAN-Routing.md",
     "LF09/5. VLAN-Konzept.md",
-    "LF09/4. Addresskonzept.md",
     "docs/LF09/TW1-Lernsituation.pdf",
     "docs/LF09/packetTracer.pkt",
     "docs/LF09/topologie.png",
@@ -259,7 +259,6 @@
     "docs/LF07/Anwendungsfaelle_Mikrocontroller.pdf",
     "docs/LF08/EER-Diagramm.png",
     "docs/LF08/EER-Diagramm.png",
-    "Excalidraw/Ergebnisse/ER-Diagramm.png",
     "Excalidraw/Ergebnisse/ER-Diagramm.png",
     "Unbenannt.canvas"
   ]
