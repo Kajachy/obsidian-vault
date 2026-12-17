@@ -1,16 +1,10 @@
-# Unternehmenskultur
-
-___
-Bestandteil folgender docs:
-- [[Leitbild, Kultur, Unternehmensziele.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
-
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Unternehmenskultur
+---
 Auch bezeichnet als __Corporate Culture__.
 
 Diese wird in verschiedenen Sichtbarkeits-Ebenen dargestellt:

@@ -1,13 +1,10 @@
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#Englisch 
-___
+---
+tags:
+  - Englisch
+Lernfeld/Fach: Englisch
+Fertig?:
+Beschreibung: all topics for english
+---
 
 # [[Ergonomics]] & [[installing and configuring hardware]] 
 - LF02
@@ -17,7 +14,7 @@ ___
 - LF03
 - Presentation
 
-# Telephoning in Business
+# [[Telephone calls]]
 - LF06
 - Moodle Test
 - Telephone Call

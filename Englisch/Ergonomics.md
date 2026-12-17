@@ -1,13 +1,13 @@
-___
-Bestandteil folgender docs:
-- [[ergonomics.png]]
+---
+tags:
+  - Englisch
+  - egonomics
+Lernfeld/Fach: Englisch
+Fertig?: true
+Beschreibung: ergonomics at the workspace
+---
 
-Online-Links:
-- 
-
-Zugehörig zu:
-#Englisch
-___
+ 
 
 # health problems associated with computers
 - aching hands, shoulders, back or head
@@ -54,7 +54,7 @@ Thanks for you attention.
 Sincerely Tim
 
 
-# Worksheet
+# Worksheet ([[ergonomics.png]])
 
 **Part 1: Vocabulary Match**
 

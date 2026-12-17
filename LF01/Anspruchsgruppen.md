@@ -1,15 +1,10 @@
-# Anspruchsgruppen
-
-___
-Bestandteil folgender docs:
-- [[Leitbild, Kultur, Unternehmensziele.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
+---
+tags:
+  - LF01
+Fertig?: true
+Beschreibung: Anspruchsgruppen
+Lernfeld/Fach: "1"
+---
 
 Auch genannt __Stakeholders__.
 

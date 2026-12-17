@@ -1,16 +1,10 @@
-# Unternehmensidentität & -philosophie
-
-___
-Bestandteil folgender docs:
-- [[Leitbild, Kultur, Unternehmensziele.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
-
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Unternehmensidentität & -philosophie
+---
 Der Prozess zur Etablierung einer [[Corporate Identity]] umfasst mehrere Schritte:
 
 1. __Ist-Aufnahme__ des aktuellen Corporate Image.

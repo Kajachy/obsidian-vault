@@ -1,16 +1,8 @@
-# Kreditrechnung
-
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF02 
-___
-
+---
+tags:
+  - LF02
+Fertig?: true
+---
 ## Fälligkeitsdarlehen
 
 - Tilgung erst in der letzten Annuität

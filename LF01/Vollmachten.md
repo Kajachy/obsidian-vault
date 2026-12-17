@@ -1,15 +1,10 @@
-# Handlungs- & Entscheidungsspielraum (Vollmachten)
-
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- https://youtu.be/f1jMaq_wYZs
-
-Zugehörig zu:
-#LF01 
-___
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Vollmachten
+---
 ## Prokura
 
 - Höchste Form der Entscheidungsgewalt-Übertragung

@@ -1,14 +1,9 @@
-___
-Bestandteil folgender docs:
-- [[docs/LF08/Nachschlagewerk.pdf|Nachschlagewerk]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF08 #LF08-Grundlagen
-___
-
+---
+tags:
+  - LF08
+  - LF08-Grundlagen
+Fertig?: true
+---
 # Einstieg
 
 ## What To Do?

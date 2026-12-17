@@ -1,15 +1,9 @@
-___
-Bestandteil folgender docs:
-- [[docs/LF08/Nachschlagewerk.pdf|Nachschlagewerk]]
-- [[Aufgabenpaket_1_Normalisierung.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF08 #LF08-Grundlagen
-___
-
+---
+tags:
+  - LF08
+  - LF08-Grundlagen
+Fertig?: true
+---
 # Rohdaten
 
 Unbereinigte Daten, Mehrere Attribute in einer Zelle, Teilweise Schreibfehler

@@ -1,16 +1,10 @@
-# Markt
-
-___
-Bestandteil folgender docs:
-- [[Marktarten und Marktstruktur.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
-
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Markt
+---
 Er wird als __virtueller Ort des Tausches__ definiert. Das Marktgleichgewicht bildet sich im Schnittpunkt von Angebot und Nachfrage durch die Gleichgewichtsmenge und den Gleichgewichtspreis.
 
 ## Marktarten

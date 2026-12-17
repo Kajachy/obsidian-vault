@@ -1,16 +1,10 @@
-# Rechtsformen
-
-___
-Bestandteil folgender docs:
-- [[Rechtsformen.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
-
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Rechtsformen
+---
 ## Definition und Bedeutung
 
 Die Rechtsform wird als das „**juristische Kleid**“ eines Unternehmens bezeichnet. 

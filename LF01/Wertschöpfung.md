@@ -1,15 +1,10 @@
-# Wertschöpfung
-
-___
-Bestandteil folgender docs:
-- [[Wertschöpfung.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Wertschöpfung
+---
 ## Grundinfos
 
 - Produkte laufen meist durch mehrere Firmen

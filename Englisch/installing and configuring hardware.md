@@ -1,13 +1,11 @@
-___
-Bestandteil folgender docs:
-- [[ergonomics.png]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#Englisch
-___
+---
+tags:
+  - Englisch
+  - hardware-english
+Lernfeld/Fach: Englisch
+Fertig?: true
+Beschreibung: installing and configuring hardware
+---
 
 # building ur own PC
 

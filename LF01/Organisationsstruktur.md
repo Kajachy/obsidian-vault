@@ -1,16 +1,10 @@
-# Organisationsstruktur
-
-___
-Bestandteil folgender docs:
-- [[Aufbauorganisation.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
-
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Organisationsstruktur
+---
 ## Definition und Grundsätze der Organisation
 
 Organisation wird im Dokument dreifach definiert: als **Tätigkeit** (Gestalten von Regelungen), als **Zustand** (geschaffene Ordnung) und als **Institution** (das Unternehmen selbst). Dabei wird zwischen dauerhaften Regelungen (Organisation) und fallweisen Regelungen (Disposition & Improvisation) unterschieden.

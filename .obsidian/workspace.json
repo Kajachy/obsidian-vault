@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "be07f920a34b050a",
+        "id": "f868dc7998c39998",
         "type": "tabs",
         "children": [
           {
-            "id": "33703b21413ab645",
+            "id": "d65f4fa40f87c170",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "LF07/Projekt/01. Projektgrundlage.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "01. Projektgrundlage"
+              "title": "Neuer Tab"
             }
           }
         ]
@@ -55,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:egonomics",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -201,7 +197,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "draw-a-mermaid:Draw a Mermaid": false,
+      "draw-a-mermaid:Draw a Mermaid": true,
       "switcher:Schnellauswahl öffnen": false,
       "graph:Graph-Ansicht öffnen": false,
       "canvas:Neuen Canvas erstellen": true,
@@ -213,40 +209,42 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "33703b21413ab645",
+  "active": "6d5a9e648d3cc00e",
   "lastOpenFiles": [
-    "LF07/Projekt/03. Datenbank.md",
+    "docs/LF06/4-ebenen-modell.png",
+    "docs/LF01/Marktarten und Marktstruktur.pdf",
+    "PoWi/Rechtsgeschäfte.md",
+    "PoWi/Nichtigkeit und Anfechtbarkeit.md",
+    "LF09/12. Gesamtdoku-Switching.md",
+    "LF09/11. Fazit.md",
+    "LF09/10. Absicherung & Sicherheit.md",
+    "LF09/9. Spanning Tree.md",
+    "LF09/8. ACLs & Testprotokoll.md",
+    "LF09/7. Inter-VLAN-Routing.md",
+    "LF09/6. Trunks & EtherChannel.md",
+    "LF09/5. VLAN-Konzept.md",
+    "LF09/4. Addresskonzept.md",
+    "LF09/3. Verkabelung.md",
+    "LF09/2. Planung.md",
+    "LF09/1. Einleitung & Aufgabe.md",
+    "LF09/0. Lernschrittplan.md",
+    "LF08/Zusammenfassung.md",
+    "LF08/SQL.md",
+    "LF08/Normalisierung.md",
+    "LF08/Modellierung.md",
+    "LF08/Benutzer & Berechtigungen.md",
+    "LF08/DBMS.md",
+    "LF08/Grundlagen.md",
+    "LF07/Projekt/08. Probleme & Lösungen.md",
+    "LF07/Projekt/07. Testfälle.md",
+    "LF07/Projekt/06. Wemos.md",
     "docs/LF07/Tabellen-Schema-esp-chat-karten.png",
     "docs/LF07/Tabellen-Schema-esp-chat-nachrichten.png",
-    "LF07/Projekt/04. Webserver.md",
-    "LF07/Projekt/06. Wemos.md",
-    "LF07/Projekt/07. Testfälle.md",
-    "LF07/Projekt/02. Wochenplanung.md",
-    "LF07/Projekt/01. Projektgrundlage.md",
-    "index.md",
-    "LF07/Grundlagen/01. Grundlagen-Home.md",
-    "LF07/Grundlagen/06. QoS - Quality of Service.md",
-    "LF07/Grundlagen/05. MQTT.md",
-    "LF07/Grundlagen/04. CPS & IoT.md",
-    "LF07/Grundlagen/03. Fall 2.md",
-    "LF07/Grundlagen/02. Fall 1.md",
     "LF07/Grundlagen",
-    "LF07/Projekt/05. Weboberfläche.md",
-    "LF07/Projekt/08. Probleme & Lösungen.md",
     "LF07/Projekt",
     "docs/Englisch/IT Milestones p 29 - Making and receiving phone calls.jpg",
-    "Englisch/Telephone calls.md",
     "docs/Englisch/IT Milestones p 30 - Intercultural box; telephone call.jpg",
-    "LF06/Skript.md",
-    "LF06/Kundengespräch.md",
-    "LF09/9. Spanning Tree.md",
-    "LF09/6. Trunks & EtherChannel.md",
-    "LF09/0. Lernschrittplan.md",
-    "LF09/12. Gesamtdoku-Switching.md",
     "docs/LF09/packetTracer.pkt",
-    "LF09/2. Planung.md",
-    "LF09/7. Inter-VLAN-Routing.md",
-    "LF09/5. VLAN-Konzept.md",
     "docs/LF09/TW1-Lernsituation.pdf",
     "docs/LF09/packetTracer.pkt",
     "docs/LF09/topologie.png",
@@ -256,7 +254,6 @@
     "docs/PoWi/Nichtige-anfechtbare-RG_AB.pdf",
     "package-lock.json",
     "LF09",
-    "docs/LF07/Anwendungsfaelle_Mikrocontroller.pdf",
     "docs/LF08/EER-Diagramm.png",
     "docs/LF08/EER-Diagramm.png",
     "Excalidraw/Ergebnisse/ER-Diagramm.png",

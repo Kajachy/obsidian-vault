@@ -1,16 +1,10 @@
-# Unternehmensziele
-
-___
-Bestandteil folgender docs:
-- [[Leitbild, Kultur, Unternehmensziele.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF01 
-___
-
+---
+tags:
+  - LF01
+Lernfeld/Fach: "1"
+Fertig?: true
+Beschreibung: Unternehmensziele
+---
 Ziel ist __IMMER__ Gewinnmaximierung, __AUßER__ bei öffentlichen/staatlichen Einrichtungen
 ## Zeitliche Dimesion
 

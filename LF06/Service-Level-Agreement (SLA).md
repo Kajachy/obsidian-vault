@@ -1,13 +1,10 @@
-___
-Bestandteil folgender docs:
-- 
+---
+tags:
+  - LF06
+Fertig?: true
+---
+https://www.gambit-group.com/de/wiki/service-level-agreement-sla/#c4341
 
-Online-Links:
-- https://www.gambit-group.com/de/wiki/service-level-agreement-sla/#c4341
-
-Zugehörig zu:
-#LF06 
-___
 
 # Was ist SLA?
 - Vertrag mit einem Dienstleister

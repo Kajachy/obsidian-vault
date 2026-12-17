@@ -1,14 +1,8 @@
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#PoWi
-___
-
+---
+tags:
+  - PoWi
+Fertig?: true
+---
 # Was gibt es für Rechtsgeschäfte?
 
 # Arten

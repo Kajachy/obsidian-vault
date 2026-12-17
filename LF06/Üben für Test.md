@@ -1,14 +1,8 @@
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF06 
-___
-
+---
+tags:
+  - LF06
+Fertig?: true
+---
 # Kommunikationsmodelle
 
 ## 4 Ebenen Modell

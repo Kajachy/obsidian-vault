@@ -1,14 +1,6 @@
-# Peripherie-Geräte
-
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF02 
-___
-
+---
+tags:
+  - LF02
+Fertig?: true
+---
 ![[Peripherie-Geräte.png]]

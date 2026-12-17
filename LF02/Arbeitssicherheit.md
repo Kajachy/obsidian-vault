@@ -1,18 +1,8 @@
-# Arbeitssicherheit
-
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- [https://www.gesetze-im-internet.de](https://www.gesetze-im-internet.de)
-- [https://www.gesetze-im-internet.de/arbschg/](https://www.gesetze-im-internet.de/arbschg/)
-- [https://www.gesetze-im-internet.de/asig/](https://www.gesetze-im-internet.de/asig/)
-
-Zugehörig zu:
-#LF02 
-___
-
+---
+tags:
+  - LF02
+Fertig?: true
+---
 ## Mögliche Gefahren bei der Einrichtung eines Arbeitsplatzes
 
 ### Ergonomische Gefahren

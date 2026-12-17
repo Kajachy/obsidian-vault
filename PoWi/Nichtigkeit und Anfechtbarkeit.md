@@ -1,13 +1,8 @@
-___
-Bestandteil folgender docs:
-- [[Nichtige-anfechtbare-RG_AB.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#PoWi
-___
+---
+tags:
+  - PoWi
+Fertig?: true
+---
 # Aufgabenlösung
 
 | Fall                     | gültig | nichtig | anfechtbar | BGB §§                   | Begründung                                                                                                                                                                                                                                                                               |

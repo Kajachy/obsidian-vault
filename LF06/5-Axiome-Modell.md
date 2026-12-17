@@ -1,13 +1,11 @@
-___
-Bestandteil folgender docs:
-- 
+---
+tags:
+  - LF06
+  - Kommunikationsmodelle
+Fertig?: true
+---
+https://www.paulwatzlawick.de/axiome.html
 
-Online-Links:
-- https://www.paulwatzlawick.de/axiome.html
-
-Zugehörig zu:
-#LF06 
-___
 # Was bedeutet Axiom?
 
 - Grundsatz, der als Wahrheit verstanden wird und keinen Beweis bedarf

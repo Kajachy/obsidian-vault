@@ -1,14 +1,9 @@
-___
-Bestandteil folgender docs:
-- [[docs/LF08/Nachschlagewerk.pdf|Nachschlagewerk]]
-- [[Aufgabenpaket_5_Benutzer_und_Rechte.pdf]]
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF08 #LF08-Grundlagen
-___
+---
+tags:
+  - LF08
+  - LF08-Grundlagen
+Fertig?: true
+---
 # Konzept
 
 | Aufgabenbereich | SELECT | INSERT | UPDATE | DELETE | CREATE | ALTER | DROP |

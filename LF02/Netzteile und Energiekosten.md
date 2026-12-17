@@ -1,16 +1,8 @@
-# Netzteile und Energiekosten
-
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF02 
-___
-
+---
+tags:
+  - LF02
+Fertig?: true
+---
 ![[Netzteil Datenblatt.png]]
 
 ## Deutsche Standards:

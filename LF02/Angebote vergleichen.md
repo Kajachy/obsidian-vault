@@ -1,14 +1,8 @@
-# Angebote vergleichen
-
-___
-Bestandteil folgender docs:
-- 
-
-Online-Links:
-- 
-
-Zugehörig zu:
-#LF02 
-___
+---
+tags:
+  - LF02
+Beschreibung: Angebote vergleichen
+Fertig?: true
+---
 
 ![[Angebote vergleichen.png]]
