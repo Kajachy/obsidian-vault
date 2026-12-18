@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f868dc7998c39998",
+        "id": "bc02522b47568be8",
         "type": "tabs",
         "children": [
           {
-            "id": "d65f4fa40f87c170",
+            "id": "822ad2371cbc4e1c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Englisch/0. Topics.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Neuer Tab"
+              "title": "0. Topics"
             }
           }
         ]
@@ -79,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 399.13671875
   },
   "right": {
     "id": "b5d86eeb52fa3083",
@@ -197,7 +201,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "draw-a-mermaid:Draw a Mermaid": true,
       "switcher:Schnellauswahl öffnen": false,
       "graph:Graph-Ansicht öffnen": false,
       "canvas:Neuen Canvas erstellen": true,
@@ -206,11 +209,21 @@
       "command-palette:Befehlspalette öffnen": false,
       "bases:Neue Base erstellen": true,
       "obsidian-excalidraw-plugin:New drawing": false,
+      "draw-a-mermaid:Draw a Mermaid": false,
       "obsidian-git:Open Git source control": false
     }
   },
   "active": "6d5a9e648d3cc00e",
   "lastOpenFiles": [
+    "Englisch/3. Telephone calls.md",
+    "docs/Englisch/IT Milestones p 30 - Intercultural box; telephone call.jpg",
+    "docs/Englisch/IT Milestones p 30 - Intercultural box; telephone call (1).jpg",
+    "docs/Englisch/Polite Enquiries.pdf",
+    "Englisch/2. installing and configuring hardware.md",
+    "Englisch/1. Ergonomics.md",
+    "Englisch/0. Topics.md",
+    "h.txt",
+    "LF07/Projekt/01. Projektgrundlage.md",
     "docs/LF06/4-ebenen-modell.png",
     "docs/LF01/Marktarten und Marktstruktur.pdf",
     "PoWi/Rechtsgeschäfte.md",
@@ -233,17 +246,11 @@
     "LF08/Normalisierung.md",
     "LF08/Modellierung.md",
     "LF08/Benutzer & Berechtigungen.md",
-    "LF08/DBMS.md",
-    "LF08/Grundlagen.md",
-    "LF07/Projekt/08. Probleme & Lösungen.md",
-    "LF07/Projekt/07. Testfälle.md",
-    "LF07/Projekt/06. Wemos.md",
     "docs/LF07/Tabellen-Schema-esp-chat-karten.png",
     "docs/LF07/Tabellen-Schema-esp-chat-nachrichten.png",
     "LF07/Grundlagen",
     "LF07/Projekt",
     "docs/Englisch/IT Milestones p 29 - Making and receiving phone calls.jpg",
-    "docs/Englisch/IT Milestones p 30 - Intercultural box; telephone call.jpg",
     "docs/LF09/packetTracer.pkt",
     "docs/LF09/TW1-Lernsituation.pdf",
     "docs/LF09/packetTracer.pkt",
@@ -252,11 +259,7 @@
     "docs/LF09",
     "docs/LF07/MQTT_Klimabox.png",
     "docs/PoWi/Nichtige-anfechtbare-RG_AB.pdf",
-    "package-lock.json",
-    "LF09",
     "docs/LF08/EER-Diagramm.png",
-    "docs/LF08/EER-Diagramm.png",
-    "Excalidraw/Ergebnisse/ER-Diagramm.png",
     "Unbenannt.canvas"
   ]
 }
